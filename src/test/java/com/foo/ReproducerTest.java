@@ -45,6 +45,6 @@ public class ReproducerTest {
                                                   .applyConnectionString(new ConnectionString(connectionString))
                                                   .build());
 
-        datastore = Morphia.createDatastore(mongoClient, databaseName());
+        datastore = Morphia.createDatastore(mongoClient);
     }
 }
